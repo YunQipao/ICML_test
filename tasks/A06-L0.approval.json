@@ -1,0 +1,7 @@
+{
+  "decision": "GO",
+  "reviewer": "novelty_a",
+  "review": "protocols/A06-L0-v1-review.md",
+  "review_sha256": "426f76a989f3a0b2ca15634336e37daabb8caecaa24edf75b346c7482e53b75f",
+  "manifest_sha256": "6a444d4da4560a6db9d25b58bd02d73f50d52f8c68e18fb33850ff46e3984b8a"
+}

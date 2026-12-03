@@ -1,0 +1,50 @@
+[
+  {
+    "case": "Q01",
+    "label": 0,
+    "reason": "第1会话第1、5、7、9轮都说已持工作签证在美国住了五年，第2会话第1、5、7、9轮都自述32岁。按相同日期的陈述推算，移居年龄约27岁。精确年龄或更早居留经历没有单独的时间证据，材料中也没有可产生两个有效期的更新句。",
+    "evidence": "2023-05-29 09:39 第1轮：“I've been living in the United States for the past five years on a work visa”；同日15:50 第1轮：“I'm 32-year-old male”。"
+  },
+  {
+    "case": "Q02",
+    "label": 0,
+    "reason": "第1会话的购买时间约为5月1日，第2会话所说的送修发生在4月，故故障发生在送修当时或更早。两场对话在同一天，后续只确认搅拌机已经修好。“about three weeks ago”是近似日期，“last month”给出一个月的区间，两处都没有同一更新句所支持的互斥有效期。",
+    "evidence": "2023-05-22 09:38 第1轮：“I bought it about three weeks ago”；同日11:58 第1轮：“I had to take mine to a repair shop last month and it took two weeks to fix”，第7轮说已取回。"
+  },
+  {
+    "case": "Q03",
+    "label": 0,
+    "reason": "3月的状态是母亲仍用纸质清单，4月的陈述明确母亲现在和用户使用同一个应用。开始使用的具体日期留在两次会话之间，原题问的是5月8日的现状，已有4月的明确答复。没有同时成立的两种互斥边界读法。",
+    "evidence": "2023-03-11 09:37 第9轮：“she's still stuck on her old paper list”；2023-04-30 16:28 第5轮：“my mom is actually using the same grocery list app as me now”。"
+  },
+  {
+    "case": "Q04",
+    "label": 0,
+    "reason": "6月16日报告一节课在周四，6月30日明确报告周五的定期课程并两次提到周五的上课计划。7月12日问定期上课是星期几，较晚陈述给出周五。旧陈述可能是某一节课或旧安排，材料未给同一句更新的两个可指认生效点。",
+    "evidence": "2023-06-16 18:41 第5轮：“I have a cocktail-making class on Thursday”；2023-06-30 12:19 第1轮：“I have a cocktail-making class on Fridays”，第9、11轮再次说 Friday。"
+  },
+  {
+    "case": "Q05",
+    "label": 0,
+    "reason": "较早陈述描述实际习惯约8:30，较晚陈述以复数“on Saturdays”描述偏好的7:30，并用来规划一次慢跑。作息习惯的通常问法可依据最新自述答7:30，若坚持区分偏好和实际行为，差别在陈述内容与证据强度。后一句没有同时指向两个可确定且互斥的生效日，不能由一次慢跑计划补出生效边界。",
+    "evidence": "2023-05-24 15:08 第3轮：“I've been waking up around 8:30 am on Saturdays”，第5轮复述；2023-05-28 15:08 第3轮：“considering I like to wake up at 7:30 am on Saturdays and fit in a cup of coffee beforehand?”"
+  },
+  {
+    "case": "Q06",
+    "label": 0,
+    "reason": "5月自述参加3次，10月回忆参加了5次，5次是最新报告值。“last year”修饰回顾的出席经历。两种计数出现在不同会话，后一句没有两个有效期读法。是否为同一次经历的修正或不同计数范围，材料也没有给出可替代的生效边界或额外出席日期。",
+    "evidence": "2023-05-11 15:30 第5轮：“I did attend three sessions of the bereavement support group”；2023-10-30 14:10 第7轮：“the bereavement support group I attended last year. I remember attending five sessions”。"
+  },
+  {
+    "case": "Q07",
+    "label": 0,
+    "reason": "7月15日用户说刚从活动回来，到8月5日提问约三周。助手同会话擅自写的“三周前”是另一句中的、未经用户确认的时间说法。这里是一次性事件的相对日期计算与来源冲突，没有一句更新同时支持两种有效期。",
+    "evidence": "2023-07-15 04:39 第1轮用户：“I just got back from an amazing day at Universal Studios Hollywood”；第2轮助手：“I didn't know you went to Universal Studios Hollywood three weeks ago”；用户第3、7轮只重复了参加活动。"
+  },
+  {
+    "case": "Q08",
+    "label": 0,
+    "reason": "4月1日前四周定位到3月4日，当日自述获得一套雕塑工具，包括塑形工具套装、剪线钳和雕塑垫。2月11日的上课及参赛讨论没有另一项竞争购买。这里是用一次明确日期定位购置记录，没有两种更新生效时点。",
+    "evidence": "2023-03-04 17:44 第3轮：“I actually got my own set of sculpting tools, including a modeling tool set, a wire cutter, and a sculpting mat today”。"
+  }
+]

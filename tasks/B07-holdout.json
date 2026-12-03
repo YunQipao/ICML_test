@@ -1,0 +1,28 @@
+{
+  "experiment": "B07-holdout",
+  "device": "cpu",
+  "wall_seconds": 90,
+  "seed": 707031,
+  "designer": "designer_b07",
+  "engineer": "engineer_b07",
+  "command": [
+    "python3",
+    "-B",
+    "research/b07.py",
+    "holdout",
+    "--development-report",
+    "runs/93f615c0bd4aad3db4720ea3ae1a5842f0469be51304f33693129a3a8941e4fe/055b849be83b484ca2890ed4d12b16a7/b07.json"
+  ],
+  "inputs": {
+    "research/b07.py": "07db78022f9bb9eb61d209bc193735bda2afcdd3097e5380e8ac184285f34a48",
+    "protocols/B07-v1.md": "62b120169394ea7e6c3fdf417df3838b92130391b6415860d403988b6b0a53f8",
+    "research/input_provenance.json": "c5f7ae7e2c8ed7b6c337f86a16db7d3974149d77668a937cdf103215b2af242d",
+    "data/tau2/retail-gpt41.json": "5fc5b96ada0fe46a463eaed98d1bfed9947fe073bac052290162dae18d71394e",
+    "data/tau2/retail-o4.json": "7135f38bbbbd46d6babe830574c8623bb276d8fd6da316580b905cf513853f98",
+    "runs/93f615c0bd4aad3db4720ea3ae1a5842f0469be51304f33693129a3a8941e4fe/055b849be83b484ca2890ed4d12b16a7/b07.json": "86b2d7a0ba93d335388376e663eb7ff15e01e39835b683e16380b0b83acef72c",
+    "protocols/B07-v1-review.md": "5fbec44a006ff8f008ac427c8fba945ab5caed709de97c3fb50192f57e7ac87c"
+  },
+  "required_outputs": [
+    "b07.json"
+  ]
+}

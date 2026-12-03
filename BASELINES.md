@@ -9,3 +9,7 @@ CPU 数据制品从 [τ²-Bench 官方仓库](https://github.com/sierra-research
 B07 复现 τ²-Bench 公布的成功判定，reward 落在 1±1e−6。官方汇总移除基础设施异常，B07 的完全配对条件须另行预注册并报告异常影响。官方源码可验证于制品发布提交。两 retail 原始配置所记内部生成对象 c30d59… 未能在公开 Git 对象库访问。两个模型的用户配置、环境配置及总种子哈希相同。[指标代码](https://github.com/sierra-research/tau2-bench/blob/989d3285ae669e49503324bdb9981bf14fccedeb/src/tau2/metrics/agent_metrics.py)
 
 A06 数据准备使用公开 [Chinook v1.4.5](https://github.com/lerocha/chinook-database/releases/tag/v1.4.5) 与 [F1DB v2026.22.0](https://github.com/f1db/f1db/releases/tag/v2026.22.0)。两份 SQLite 数据库通过只读 quick_check。前者是示例库，后者为真实赛车记录。SHA-256 与下载入口见 research/sql_input_provenance.json。尚未运行查询成果比较。
+
+B04 的 [LongMemEval oracle 公共制品](https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned/resolve/98d7416c24c778c2fee6e6f3006e7a073259d48f/longmemeval_oracle.json) 已校验 LFS 哈希。500 条，来源、版本和结构见 research/longmemeval_input_provenance.json。它提供问答及证据会话，适用于先估计现象是否可观测。
+
+B04 [元数据审计](handoffs/b04-data-preflight.json) 从两个时间相关层固定抽 60 题，11 题含提问时间之后的会话，共 16 段，其中 1 题没有严格可见前缀。这里只核对时间戳和会话对应关系，未标注内容、实际歧义或行动价值。

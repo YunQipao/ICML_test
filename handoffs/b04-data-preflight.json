@@ -1,0 +1,29 @@
+{
+  "study": "B04 timestamp feasibility audit",
+  "dataset_sha256": "821a2034d219ab45846873dd14c14f12cfe7776e73527a483f9dac095d38620c",
+  "selected_questions": 60,
+  "ordered_id_list_sha256": "6c2a8ae1ab85473a7251524e6fa3de63f20ce71bc3baef2adcf1afc1f7d08111",
+  "stats": {
+    "knowledge-update": {
+      "frame_tasks": 72,
+      "ordered": 30,
+      "sessions": 60,
+      "later_sessions": 2,
+      "same_time_sessions": 0,
+      "tasks_with_later_sessions": 2,
+      "tasks_with_same_time_sessions": 0,
+      "tasks_with_empty_strict_prefix": 0
+    },
+    "temporal-reasoning": {
+      "frame_tasks": 127,
+      "ordered": 30,
+      "sessions": 69,
+      "later_sessions": 14,
+      "same_time_sessions": 0,
+      "tasks_with_later_sessions": 9,
+      "tasks_with_same_time_sessions": 0,
+      "tasks_with_empty_strict_prefix": 1
+    }
+  },
+  "evidence_type": "dataset metadata"
+}

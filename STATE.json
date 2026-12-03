@@ -1,27 +1,56 @@
 {
   "schema_version": 1,
-  "phase": "BATCH_1_LEVEL_1",
+  "phase": "BATCH_2_LITERATURE_AND_INDEPENDENT_IDEATION",
   "status": "ACTIVE_CPU",
   "gpu_status": "AVAILABLE_PREFLIGHT_REQUIRED",
   "gpu_wait_started_utc": "2026-12-03T12:36:06Z",
   "gpu_wait_deadline_utc": "2026-12-04T12:36:06Z",
   "gpu_observer_pid": 116704,
   "gpu_hours_used": 0,
-  "completed_batches": 0,
-  "batch": 1,
+  "completed_batches": 1,
+  "batch": 2,
   "project_plan": "EXPERIMENT_PLAN.md",
-  "cases_admitted": [
+  "cases_admitted": [],
+  "task_ids": [
+    "d71f0b68511bc6b6301f0a913fab7e3e4e51d500587110eed08784e5a944abdb",
+    "6a444d4da4560a6db9d25b58bd02d73f50d52f8c68e18fb33850ff46e3984b8a",
+    "93f615c0bd4aad3db4720ea3ae1a5842f0469be51304f33693129a3a8941e4fe",
+    "4d6c8cd483c3b16697a9e8b50a235e20813d9c338da63e1ea11c9090236dd513"
+  ],
+  "research_revisions": {
+    "A06": 1,
+    "B07": 1
+  },
+  "next": [
+    "Freeze and score 20 Batch 2 ideas",
+    "Deep-review 5–10 priority candidates",
+    "Only admit independent-review-approved kill experiments"
+  ],
+  "scientist_handoff_hashes": {
+    "A": "4059f71b37104a820dc544c8324bc0e67d7c5967b1a3b4a87cd415e3e891e333",
+    "B": "a6db127044baa7cb6b4a2b201ede23289304dedad531e3c5e415752f7f52d1ba"
+  },
+  "input_provenance": "research/input_provenance.json",
+  "gpu_last_probe_utc": "2026-12-03T12:55:47Z",
+  "paper_claims_verified": 0,
+  "candidate_screening": {
+    "GO_LEVEL_1": 3,
+    "REVISE": 8,
+    "INCONCLUSIVE": 1,
+    "NO_GO": 8
+  },
+  "gpu_observer_status": "EXITED_AFTER_FIRST_AVAILABLE_SAMPLE",
+  "case_progress": {
+    "B07": "STOPPED_ON_PANEL_GENERALIZATION_INCONCLUSIVE",
+    "A06": "STOPPED_AFTER_ONE_REVISION_NO_COST_PRESSURE",
+    "B04": "PILOT_INCONCLUSIVE_STOPPED"
+  },
+  "batch_1_admitted": [
     "A06",
     "B04",
     "B07"
   ],
-  "task_ids": [],
-  "research_revisions": {},
-  "next": [
-    "Execute B07 frozen CPU dev gate",
-    "Complete A06 and B04 preregistration and feasibility audit"
-  ],
-  "candidate_ids": [
+  "batch_1_candidate_ids": [
     "A01",
     "A02",
     "A03",
@@ -43,17 +72,5 @@
     "B09",
     "B10"
   ],
-  "scientist_handoff_hashes": {
-    "A": "4059f71b37104a820dc544c8324bc0e67d7c5967b1a3b4a87cd415e3e891e333",
-    "B": "a6db127044baa7cb6b4a2b201ede23289304dedad531e3c5e415752f7f52d1ba"
-  },
-  "input_provenance": "research/input_provenance.json",
-  "gpu_last_probe_utc": "2026-12-03T12:49:00Z",
-  "paper_claims_verified": 0,
-  "candidate_screening": {
-    "GO_LEVEL_1": 3,
-    "REVISE": 8,
-    "INCONCLUSIVE": 1,
-    "NO_GO": 8
-  }
+  "candidate_ids": []
 }

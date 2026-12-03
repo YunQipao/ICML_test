@@ -1,0 +1,7 @@
+{
+  "decision": "GO",
+  "reviewer": "novelty_b",
+  "review": "protocols/B07-v1-review.md",
+  "review_sha256": "5fbec44a006ff8f008ac427c8fba945ab5caed709de97c3fb50192f57e7ac87c",
+  "manifest_sha256": "93f615c0bd4aad3db4720ea3ae1a5842f0469be51304f33693129a3a8941e4fe"
+}

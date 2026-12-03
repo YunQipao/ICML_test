@@ -1,0 +1,25 @@
+{
+  "task": "B04_L0",
+  "sample": 8,
+  "annotations_completed": [
+    8,
+    8
+  ],
+  "ordinal_counts": [
+    {
+      "0": 8
+    },
+    {
+      "0": 8
+    }
+  ],
+  "matching_labels": 8,
+  "strict_q_joint": 0,
+  "missing_or_uncertain": 0,
+  "decision": "INCONCLUSIVE_INSUFFICIENT_PILOT_SUPPORT",
+  "packet_manifest_sha256": "5e98afe5899d73991950eaa1e22ed5fd3052b31787ef4c10bd3990c11a902886",
+  "annotation_sha256": {
+    "b04-annotation-a.json": "2fe138efe624c7369a83c6793d4b09eb0f677679e09a3b4bee49823dff49730b",
+    "b04-annotation-b.json": "f1d588e0dcabfe91b69e984076e175a0282b3d7bcc0e575623af74ef3ccf8d74"
+  }
+}

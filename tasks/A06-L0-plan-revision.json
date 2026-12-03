@@ -1,0 +1,26 @@
+{
+  "experiment": "A06-L0-plan-revision",
+  "device": "cpu",
+  "wall_seconds": 60,
+  "seed": 17,
+  "designer": "designer_a06",
+  "engineer": "research_director",
+  "command": [
+    "python3",
+    "-B",
+    "research/a06_l0_v2.py"
+  ],
+  "inputs": {
+    "research/a06_l0.py": "e7c4cc60b294727110b7d4b8d150fcf33dd911db05c5475512ceee5888d248cb",
+    "research/a06_l0_v2.py": "522f8fe95039d752da02f1fe395aaacdb2966c5b7dc5850419a618fd9587725b",
+    "protocols/A06-L0-v1.md": "c8333a04191483c58bb5379d39ab2bf7a724cf3594eec97818627d2657d13ac1",
+    "protocols/A06-L0-v2.md": "a69209fef144b421048759bc65f05aab277d6653efd0606e12a8a2b1da5ab863",
+    "research/sql_input_provenance.json": "bbb438d4080399397c0191aee15763b766744bf9534973bfbf4f10e0e227853b",
+    "data/sql/chinook.sqlite": "bdf635be69850bd3be09c9a2dbeef7ddfb80036bd3ef3381383cd03b61e4a61a",
+    "data/sql/f1db.sqlite": "1703ff219124a07b440112df211c00b2b1d86a72e5a2de181eb608c347f8fcfc",
+    "protocols/A06-L0-v2-review.md": "f581758c94f03184638fd764dd3c1321cc3db03516c4d67d8877c3a3725dd253"
+  },
+  "required_outputs": [
+    "a06-l0-v2.json"
+  ]
+}

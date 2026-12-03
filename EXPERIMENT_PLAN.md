@@ -8,3 +8,11 @@
 4. 资源轮询只观察设备，发现空闲仍需当前批准任务、持锁复查、设备限制和预算检查。用户无须介入常规调度。
 
 运行命令为 `python3 -B research/run.py run --manifest <task.json> --approval <approval.json>`。在服务器使用 `.venv/bin/python`，可用 nohup 保持运行，跳过已完成任务。运行日志下的 `started.json`、`process.json` 和 `finished.json` 是恢复依据。若意外中断且无结束记录，保留耗时预留，Director 核查原进程和日志后才能另立尝试。
+
+## 批 1 最小任务
+
+| ID | 状态与下一闸门 |
+|---|---|
+| B07 | 独立预审批准，完成 38 任务开发数据闸门及一次 76 任务留出。两份原始输出和代码哈希已快照，结果待独立分析及可靠性抽查。 |
+| A06 | 两份数据校验通过，L0 六题盲态草案待独立预审。 |
+| B04 | LongMemEval oracle 哈希已验证，冻结样本和盲态标注设计稿待独立审阅。 |
