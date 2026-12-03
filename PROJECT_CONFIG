@@ -1,0 +1,30 @@
+{
+  "research_areas": [
+    "LLM",
+    "Agent",
+    "AI system"
+  ],
+  "venue": "ICML",
+  "excluded_topics": [],
+  "exploration_started_utc": "2026-12-03T12:36:06Z",
+  "exploration_deadline_utc": "2026-12-06T12:36:06Z",
+  "latest_gpu_wait_deadline_utc": "2026-12-04T12:36:06Z",
+  "max_exploration_hours": 72,
+  "max_batches": 10,
+  "ideas_per_batch": 20,
+  "max_validation_ideas_per_batch": 5,
+  "max_revisions_per_idea": 3,
+  "max_gpu_hours": 24,
+  "max_subagents": 4,
+  "max_concurrent_gpu_runs": 1,
+  "max_resource_wait_hours": 24,
+  "resource_poll_minutes": 15,
+  "local_path": "/Users/palma/Downloads/ICML_test",
+  "server_project_path": "/luot/luotao",
+  "github": "https://github.com/YunQipao/ICML_test",
+  "github_publish_authorized": false,
+  "gpu_device_uuid": "GPU-0e7cd414-ed7d-e568-0d86-f40394b2642b",
+  "gpu_name": "NVIDIA A100-SXM4-40GB",
+  "active_server_runner_path": "/luot/luotao/icml_research",
+  "max_exploration_task_attempts": 200
+}

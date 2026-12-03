@@ -1,0 +1,87 @@
+{
+  "revision": "989d3285ae669e49503324bdb9981bf14fccedeb",
+  "source": "sierra-research/tau2-bench",
+  "files": {
+    "retail-gpt41.json": {
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/989d3285ae669e49503324bdb9981bf14fccedeb/data/tau2/results/final/gpt-4.1-2025-04-14_retail_default_gpt-4.1-2025-04-14_4trials.json",
+      "sha256": "5fc5b96ada0fe46a463eaed98d1bfed9947fe073bac052290162dae18d71394e",
+      "bytes": 22044059,
+      "runs": 456,
+      "tasks": 114,
+      "trials_per_task_histogram": {
+        "4": 114
+      },
+      "unique_task_trial_seed": 456,
+      "missing_seeds": 0
+    },
+    "retail-o4.json": {
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/989d3285ae669e49503324bdb9981bf14fccedeb/data/tau2/results/final/o4-mini-2025-04-16_retail_default_gpt-4.1-2025-04-14_4trials.json",
+      "sha256": "7135f38bbbbd46d6babe830574c8623bb276d8fd6da316580b905cf513853f98",
+      "bytes": 22066527,
+      "runs": 456,
+      "tasks": 114,
+      "trials_per_task_histogram": {
+        "4": 114
+      },
+      "unique_task_trial_seed": 456,
+      "missing_seeds": 0
+    },
+    "telecom-mini.json": {
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/989d3285ae669e49503324bdb9981bf14fccedeb/data/tau2/results/final/gpt-4.1-mini-2025-04-14_telecom_base_gpt-4.1-2025-04-14_4trials.json",
+      "sha256": "04fad1a6fb3ff8804be31c54cf5a993b64868e37683c226e014e7adbf60841d9",
+      "bytes": 51038687,
+      "runs": 456,
+      "tasks": 114,
+      "trials_per_task_histogram": {
+        "4": 114
+      },
+      "unique_task_trial_seed": 456,
+      "missing_seeds": 0
+    }
+  },
+  "retail_pair_metadata": {
+    "overlap_task_trial_seed": 456,
+    "identical_retail_task_definitions": 114
+  },
+  "generation_metadata": {
+    "retail-gpt41.json": {
+      "generation_git_commit": "c30d59aaa71c65f9b9eb6a8f8636b48945028fcf",
+      "number_trials": 4,
+      "max_steps": 200,
+      "max_errors": 10,
+      "user_model": "gpt-4.1-2025-04-14",
+      "user_model_temperature": 0.0,
+      "agent_model": "gpt-4.1-2025-04-14",
+      "domain": "retail",
+      "declared_seed": 300,
+      "user_configuration_sha256": "f814e3108ea8740d979bff62545759738582c8d00cdd371c1b25b89cb2110fc9",
+      "environment_configuration_sha256": "5969b61abfb06918651f97b1a07d9b228b827152c13a1954758b6ef232ae0dfb"
+    },
+    "retail-o4.json": {
+      "generation_git_commit": "c30d59aaa71c65f9b9eb6a8f8636b48945028fcf",
+      "number_trials": 4,
+      "max_steps": 200,
+      "max_errors": 10,
+      "user_model": "gpt-4.1-2025-04-14",
+      "user_model_temperature": 0.0,
+      "agent_model": "o4-mini-2025-04-16",
+      "domain": "retail",
+      "declared_seed": 300,
+      "user_configuration_sha256": "f814e3108ea8740d979bff62545759738582c8d00cdd371c1b25b89cb2110fc9",
+      "environment_configuration_sha256": "5969b61abfb06918651f97b1a07d9b228b827152c13a1954758b6ef232ae0dfb"
+    },
+    "telecom-mini.json": {
+      "generation_git_commit": "ade39493be54aad326a4c65295f77fe09780329b",
+      "number_trials": 4,
+      "max_steps": 200,
+      "max_errors": 10,
+      "user_model": "gpt-4.1-2025-04-14",
+      "user_model_temperature": 0.0,
+      "agent_model": "gpt-4.1-mini-2025-04-14",
+      "domain": "telecom",
+      "declared_seed": 300,
+      "user_configuration_sha256": "f814e3108ea8740d979bff62545759738582c8d00cdd371c1b25b89cb2110fc9",
+      "environment_configuration_sha256": "aa7c8ec7623757dcc9fb0301ac2487668777cda276786b2e830fe2e5b0c9cfe0"
+    }
+  }
+}

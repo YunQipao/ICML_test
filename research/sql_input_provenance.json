@@ -1,0 +1,18 @@
+{
+  "chinook.sqlite": {
+    "url": "https://github.com/lerocha/chinook-database/releases/download/v1.4.5/Chinook_Sqlite.sqlite",
+    "sha256": "bdf635be69850bd3be09c9a2dbeef7ddfb80036bd3ef3381383cd03b61e4a61a",
+    "bytes": 1067008
+  },
+  "f1db.zip": {
+    "url": "https://github.com/f1db/f1db/releases/download/v2026.22.0/f1db-sqlite.zip",
+    "sha256": "63baf8bf3c21743f940b8640e14aecc80fe3f4227e9f47b4343571b249e77bf7",
+    "bytes": 15746951
+  },
+  "f1db.sqlite": {
+    "derived_from": "f1db.db",
+    "archive": "f1db.zip",
+    "sha256": "1703ff219124a07b440112df211c00b2b1d86a72e5a2de181eb608c347f8fcfc",
+    "bytes": 74235904
+  }
+}
