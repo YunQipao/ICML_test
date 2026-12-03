@@ -1,0 +1,52 @@
+{
+  "revision": "8e19f778bea4574b727df4f3b6f3faf598fa3dd4",
+  "files": {
+    "2026-08-30.jsonl.zst": {
+      "url": "https://huggingface.co/datasets/harvardMadsys/freeinference_agentic_trace/resolve/8e19f778bea4574b727df4f3b6f3faf598fa3dd4/release/2026-08-30_2026-09-05/traces/2026-08-30.jsonl.zst",
+      "sha256": "ed887579fc11e6c983a3b23cd40b8e4688b9209cccfa7c9d2130208c1f81b4cd",
+      "provider_sha256": "ed887579fc11e6c983a3b23cd40b8e4688b9209cccfa7c9d2130208c1f81b4cd",
+      "bytes": 15754355
+    },
+    "2026-08-31.jsonl.zst": {
+      "url": "https://huggingface.co/datasets/harvardMadsys/freeinference_agentic_trace/resolve/8e19f778bea4574b727df4f3b6f3faf598fa3dd4/release/2026-08-30_2026-09-05/traces/2026-08-31.jsonl.zst",
+      "sha256": "a9c633db1892a19646db8b462fc280ad892b0f1401d73a214a4a965d4764d919",
+      "provider_sha256": "a9c633db1892a19646db8b462fc280ad892b0f1401d73a214a4a965d4764d919",
+      "bytes": 14465103
+    },
+    "2026-09-01.jsonl.zst": {
+      "url": "https://huggingface.co/datasets/harvardMadsys/freeinference_agentic_trace/resolve/8e19f778bea4574b727df4f3b6f3faf598fa3dd4/release/2026-08-30_2026-09-05/traces/2026-09-01.jsonl.zst",
+      "sha256": "e73649253f159ae41cd5ebb10bf09927268e84342fc2f5a7378c66568b99e566",
+      "provider_sha256": "e73649253f159ae41cd5ebb10bf09927268e84342fc2f5a7378c66568b99e566",
+      "bytes": 10381012
+    },
+    "2026-09-02.jsonl.zst": {
+      "url": "https://huggingface.co/datasets/harvardMadsys/freeinference_agentic_trace/resolve/8e19f778bea4574b727df4f3b6f3faf598fa3dd4/release/2026-08-30_2026-09-05/traces/2026-09-02.jsonl.zst",
+      "sha256": "977771949e102613f028d8ea5d9623dab8bbff8c1da33b03a21e84bea2bb9e08",
+      "provider_sha256": "977771949e102613f028d8ea5d9623dab8bbff8c1da33b03a21e84bea2bb9e08",
+      "bytes": 10634027
+    },
+    "2026-09-03.jsonl.zst": {
+      "url": "https://huggingface.co/datasets/harvardMadsys/freeinference_agentic_trace/resolve/8e19f778bea4574b727df4f3b6f3faf598fa3dd4/release/2026-08-30_2026-09-05/traces/2026-09-03.jsonl.zst",
+      "sha256": "237eae0d607724ebddf1e28bb72465df7853aaeebaf4438f0c391acee2c56810",
+      "provider_sha256": "237eae0d607724ebddf1e28bb72465df7853aaeebaf4438f0c391acee2c56810",
+      "bytes": 10332453
+    },
+    "2026-09-04.jsonl.zst": {
+      "url": "https://huggingface.co/datasets/harvardMadsys/freeinference_agentic_trace/resolve/8e19f778bea4574b727df4f3b6f3faf598fa3dd4/release/2026-08-30_2026-09-05/traces/2026-09-04.jsonl.zst",
+      "sha256": "ec7396e4ba225bd677a7bab1aa11e96f426c5cb14ff6f3c214a6bf3b50fa5436",
+      "provider_sha256": "ec7396e4ba225bd677a7bab1aa11e96f426c5cb14ff6f3c214a6bf3b50fa5436",
+      "bytes": 13786301
+    },
+    "2026-09-05.jsonl.zst": {
+      "url": "https://huggingface.co/datasets/harvardMadsys/freeinference_agentic_trace/resolve/8e19f778bea4574b727df4f3b6f3faf598fa3dd4/release/2026-08-30_2026-09-05/traces/2026-09-05.jsonl.zst",
+      "sha256": "734c58573334a58e8259f01421bfbfcd51933ac8b6df1980c10a495ed04ec794",
+      "provider_sha256": "734c58573334a58e8259f01421bfbfcd51933ac8b6df1980c10a495ed04ec794",
+      "bytes": 9064146
+    }
+  },
+  "equivalent_pinned_release": {
+    "revision": "2ae3d352d6f7ce83fcdd8d01f1446867ec07a94d",
+    "equal_sha256_for_all": 7,
+    "method": "author-published LFS SHA-256 in prior release tree"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "experiment": "D10-live-tool-queue",
+  "device": "cpu",
+  "wall_seconds": 600,
+  "seed": 17,
+  "designer": "designer_d10",
+  "engineer": "engineer_d10",
+  "command": [
+    ".venv/bin/python",
+    "-B",
+    "research/d10_l0.py"
+  ],
+  "inputs": {
+    "research/d10_l0.py": "e123dba6ffb9717eab7d61abad44e6db4a5720600853b0ba262d0472a9dd970f",
+    "research/d10_metrics.py": "1f268662a3b1daade1dc6a7f803cbee9f6a636f7afa08b289ab78cd18b3b3f65",
+    "tests/test_d10.py": "ad3bbe3c270174f75c0bf2e7a26d09e03e9bdefd4d3c59643fbcf0e7a88d9e26",
+    "protocols/D10-L0-v1.md": "b9685813be4b8d1a0002f22fc99029c86905f61306f9a95632ee750f17963a4d",
+    "protocols/D10-L0-v1-review.md": "be21467c82fda9428d1d9d69af481df73a75e403dc84bbd83a9822d1d40562ed",
+    "handoffs/engineer-d10.md": "37a95b3dfe29bafba6be430adcd617b6465d4f2c81ed2dcba58517485e536a65",
+    "protocols/D10-L0-v1-approved.md": "ab7339ae86ccf664b1760c0cf3275712af58c0d57d0d3a518a164f47368302e7"
+  },
+  "required_outputs": [
+    "d10-frozen.json",
+    "d10-calibration.json",
+    "d10-events.jsonl",
+    "d10-trials.jsonl",
+    "d10-summary.json"
+  ]
+}

@@ -13,3 +13,9 @@ A06 数据准备使用公开 [Chinook v1.4.5](https://github.com/lerocha/chinook
 B04 的 [LongMemEval oracle 公共制品](https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned/resolve/98d7416c24c778c2fee6e6f3006e7a073259d48f/longmemeval_oracle.json) 已校验 LFS 哈希。500 条，来源、版本和结构见 research/longmemeval_input_provenance.json。它提供问答及证据会话，适用于先估计现象是否可观测。
 
 B04 [元数据审计](handoffs/b04-data-preflight.json) 从两个时间相关层固定抽 60 题，11 题含提问时间之后的会话，共 16 段，其中 1 题没有严格可见前缀。这里只核对时间戳和会话对应关系，未标注内容、实际歧义或行动价值。
+
+## 第 2 批公开制品
+
+- [Azure Splitwise 原始推理负载](https://github.com/Azure/AzurePublicDataset/blob/master/AzureLLMInferenceDataset2023.md)。已固定下载代码 8,819 请求与对话 19,366 请求，含到达、输入和输出长度。
+- [GitHub Copilot Coding Agent 2026](https://github.com/Azure/AzurePublicDataset/blob/master/GitHubCopilotCodingAgentDataset2026.md)。已下载发布方 SHA-256 核验的 2026-06-06 日分片。公开字段包括匿名模型、会话、调用、工具批次和令牌，不含工具内容、生产共享队列 ID 或终态效果。研究报告须归因于 Liu 等 arXiv:2608.00101。
+- 原始文件链接及哈希见 [serving_input_provenance.json](research/serving_input_provenance.json)。

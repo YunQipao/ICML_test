@@ -1,0 +1,2 @@
+{"timestamp_utc": "2026-12-03T12:40:47.578838+00:00", "state": "WAITING_RESOURCE", "reason": "WAITING_RESOURCE: authorized GPU is occupied"}
+{"timestamp_utc": "2026-12-03T12:55:47.726946+00:00", "state": "AVAILABLE_PREFLIGHT_REQUIRED", "used_mib": 4, "utilization_percent": 0, "project_processes": 0}

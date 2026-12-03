@@ -1,0 +1,29 @@
+{
+  "experiment": "C07-data-gate",
+  "device": "cpu",
+  "wall_seconds": 240,
+  "seed": 7,
+  "designer": "designer_c07",
+  "engineer": "research_director",
+  "command": [
+    ".venv/bin/python",
+    "-B",
+    "research/c07_l0.py"
+  ],
+  "inputs": {
+    "research/c07_l0.py": "9bae6159c29ea0dde6592c389da6ff1891503f00c2dc6a15759015b35a8369f7",
+    "protocols/C07-L0-v1.md": "bd071b164d7598bb41c40972c5d751085e97d6304cdfdb34be7c79318365e72d",
+    "research/harvard_input_provenance.json": "f63ac8da20a9f09140007c84051bd301221770f977157d1abda05a82adac7dc4",
+    "data/harvard/2026-08-30.jsonl.zst": "ed887579fc11e6c983a3b23cd40b8e4688b9209cccfa7c9d2130208c1f81b4cd",
+    "data/harvard/2026-08-31.jsonl.zst": "a9c633db1892a19646db8b462fc280ad892b0f1401d73a214a4a965d4764d919",
+    "data/harvard/2026-09-01.jsonl.zst": "e73649253f159ae41cd5ebb10bf09927268e84342fc2f5a7378c66568b99e566",
+    "data/harvard/2026-09-02.jsonl.zst": "977771949e102613f028d8ea5d9623dab8bbff8c1da33b03a21e84bea2bb9e08",
+    "data/harvard/2026-09-03.jsonl.zst": "237eae0d607724ebddf1e28bb72465df7853aaeebaf4438f0c391acee2c56810",
+    "data/harvard/2026-09-04.jsonl.zst": "ec7396e4ba225bd677a7bab1aa11e96f426c5cb14ff6f3c214a6bf3b50fa5436",
+    "data/harvard/2026-09-05.jsonl.zst": "734c58573334a58e8259f01421bfbfcd51933ac8b6df1980c10a495ed04ec794",
+    "protocols/C07-L0-v1-review.md": "4d7eefaf6ed2ad7d2cc414de7d174ee4b2631ef6900f0a8131d913f6c1bfeca1"
+  },
+  "required_outputs": [
+    "c07-l0.json"
+  ]
+}

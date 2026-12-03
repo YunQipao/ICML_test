@@ -1,0 +1,2 @@
+# Frozen decoder for the tested macOS ARM64 / CPython 3.9 CPU environment.
+zstandard==0.25.0 --hash=sha256:4b14abacf83dfb5c25eb4e4a79520de9e7e205f72c9ee7702f91233ae57d33a2

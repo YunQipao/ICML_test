@@ -1,0 +1,7 @@
+{
+  "decision": "GO",
+  "reviewer": "novelty_d",
+  "review": "protocols/D10-L0-v1-approved.md",
+  "review_sha256": "ab7339ae86ccf664b1760c0cf3275712af58c0d57d0d3a518a164f47368302e7",
+  "manifest_sha256": "4c71c848a9b83bb53ae74ad0ecc474f5b9dcbabdd3f3c3da3c597a8436366da7"
+}

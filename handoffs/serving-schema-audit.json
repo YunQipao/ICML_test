@@ -1,0 +1,27 @@
+{
+  "copilot-2026-06-06.tar.gz": {
+    "sessions": 10674,
+    "turns": 41827,
+    "llm_calls": 354297,
+    "tool_batches": 296227,
+    "matching_parent_ids": 293128,
+    "unlinked_parent_ids": 3099,
+    "tool_batches_with_explicit_queue_id": 0
+  },
+  "AzureLLMInferenceTrace_code.csv": {
+    "columns": [
+      "TIMESTAMP",
+      "ContextTokens",
+      "GeneratedTokens"
+    ],
+    "requests": 8819
+  },
+  "AzureLLMInferenceTrace_conv.csv": {
+    "columns": [
+      "TIMESTAMP",
+      "ContextTokens",
+      "GeneratedTokens"
+    ],
+    "requests": 19366
+  }
+}

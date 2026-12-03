@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "phase": "BATCH_2_LITERATURE_AND_INDEPENDENT_IDEATION",
-  "status": "ACTIVE_CPU",
+  "phase": "EXPLORATION_STOPPED_NO_ADVANCEMENT",
+  "status": "STOPPED",
   "gpu_status": "AVAILABLE_PREFLIGHT_REQUIRED",
   "gpu_wait_started_utc": "2026-12-03T12:36:06Z",
   "gpu_wait_deadline_utc": "2026-12-04T12:36:06Z",
   "gpu_observer_pid": 116704,
   "gpu_hours_used": 0,
-  "completed_batches": 1,
+  "completed_batches": 2,
   "batch": 2,
   "project_plan": "EXPERIMENT_PLAN.md",
   "cases_admitted": [],
@@ -15,17 +15,15 @@
     "d71f0b68511bc6b6301f0a913fab7e3e4e51d500587110eed08784e5a944abdb",
     "6a444d4da4560a6db9d25b58bd02d73f50d52f8c68e18fb33850ff46e3984b8a",
     "93f615c0bd4aad3db4720ea3ae1a5842f0469be51304f33693129a3a8941e4fe",
-    "4d6c8cd483c3b16697a9e8b50a235e20813d9c338da63e1ea11c9090236dd513"
+    "4d6c8cd483c3b16697a9e8b50a235e20813d9c338da63e1ea11c9090236dd513",
+    "616440991d5653932e31e2afdcf6569885e6ce5d9f80dfe937b8c2beeaaf6926",
+    "4c71c848a9b83bb53ae74ad0ecc474f5b9dcbabdd3f3c3da3c597a8436366da7"
   ],
   "research_revisions": {
     "A06": 1,
     "B07": 1
   },
-  "next": [
-    "Freeze and score 20 Batch 2 ideas",
-    "Deep-review 5–10 priority candidates",
-    "Only admit independent-review-approved kill experiments"
-  ],
+  "next": [],
   "scientist_handoff_hashes": {
     "A": "4059f71b37104a820dc544c8324bc0e67d7c5967b1a3b4a87cd415e3e891e333",
     "B": "a6db127044baa7cb6b4a2b201ede23289304dedad531e3c5e415752f7f52d1ba"
@@ -43,7 +41,10 @@
   "case_progress": {
     "B07": "STOPPED_ON_PANEL_GENERALIZATION_INCONCLUSIVE",
     "A06": "STOPPED_AFTER_ONE_REVISION_NO_COST_PRESSURE",
-    "B04": "PILOT_INCONCLUSIVE_STOPPED"
+    "B04": "PILOT_INCONCLUSIVE_STOPPED",
+    "C07": "DATA_GATE_NO_GO",
+    "C08": "STOPPED_CONTEMPORANEOUS_NOVELTY_CONFLICT",
+    "D10": "L0_INCONCLUSIVE_NO_GO_FOR_EXPANSION"
   },
   "batch_1_admitted": [
     "A06",
@@ -72,5 +73,48 @@
     "B09",
     "B10"
   ],
-  "candidate_ids": []
+  "candidate_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "D01",
+    "D02",
+    "D03",
+    "D04",
+    "D05",
+    "D06",
+    "D07",
+    "D08",
+    "D09",
+    "D10"
+  ],
+  "batch_2_scientist_handoff_hashes": {
+    "C": "f80f9e0766ab84e2bb2a7782f346300a110f530786300a94426fea2773ca3362",
+    "D": "3bb2aee3afb7c93f80019c5b6975e549cebb847cbec12e3ddded4accd902741b"
+  },
+  "batch_2_literature": "LITERATURE-BATCH2.md",
+  "stopped_at_utc": "2026-12-03T13:30:01.513058+00:00",
+  "elapsed_exploration_seconds": 3236,
+  "stop_reason": "Two completed batches without a candidate that met a preregistered gate for independent confirmation",
+  "batches_without_stage_advancement": 2,
+  "registered_cpu_task_attempts": 6,
+  "candidates_generated_total": 40,
+  "deep_novelty_reviews_total": 13,
+  "batch_2_executed": [
+    "C07",
+    "D10"
+  ],
+  "resume_requirements": "SCALE-PLAN.md",
+  "budget_checks": {
+    "wall_exhausted": false,
+    "batches_exhausted": false,
+    "gpu_exhausted": false
+  }
 }

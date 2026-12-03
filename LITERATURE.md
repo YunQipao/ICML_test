@@ -81,3 +81,7 @@ CPU 实验共同口径：训练/验证/测试按任务或接口家族切分，�
 已下载 Sierra 固定提交 `989d3285ae669e49503324bdb9981bf14fccedeb` 下的三份原始 JSON，文件链接及哈希见 [input_provenance.json](research/input_provenance.json)。两份 retail 制品共有 114 个相同任务定义和 456 个配对键。第三份 telecom 固定归档可用于校验独立域与故障工具结构。此项只核对制品及结构。
 
 顺序推断的硬基线另包括 [Off-Policy Confidence Sequences，ICML 2021](https://proceedings.mlr.press/v139/karampatziakis21a.html)、[Anytime-valid off-policy inference for contextual bandits](https://arxiv.org/abs/2210.10768)、[Confidence sequences for sampling without replacement，NeurIPS 2020](https://proceedings.neurips.cc/paper/2020/hash/e96c7de8f6390b1e6c71556e4e0a4959-Abstract.html)。配对本身与重要性加权的 anytime-valid 推断均已有先例，组合的增量价值需要严格对照。[生产环境 Agent 自适应基准与分层固定子集](https://arxiv.org/abs/2609.21267) 是方法增量的直接对照。
+
+## 第 2 批
+
+探索转向多智能体的工作组合和推理系统。新增 15 项原始工作和制品，见 [第 2 批文献图谱](LITERATURE-BATCH2.md)。公共系统元数据可校验到达与调用结构，策略反事实仍需要受控实验。
