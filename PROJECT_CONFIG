@@ -22,9 +22,15 @@
   "local_path": "/Users/palma/Downloads/ICML_test",
   "server_project_path": "/luot/luotao",
   "github": "https://github.com/YunQipao/ICML_test",
-  "github_publish_authorized": false,
+  "github_publish_authorized": true,
   "gpu_device_uuid": "GPU-0e7cd414-ed7d-e568-0d86-f40394b2642b",
   "gpu_name": "NVIDIA A100-SXM4-40GB",
   "active_server_runner_path": "/luot/luotao/icml_research",
-  "max_exploration_task_attempts": 200
+  "max_exploration_task_attempts": 200,
+  "github_publication_scope": [
+    "research code",
+    "research plans",
+    "results summaries",
+    "independent reviews"
+  ]
 }

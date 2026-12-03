@@ -12,4 +12,4 @@
 
 关键限制是公开日志经常只能提供匹配、时间或嵌套关系，缺少支持干预归因的运行时绑定。D10 的模型阶段为 sleep 代理，工具为真实本地执行。A06 两个数据族只用于预筛，B04 只用于候选材料发现。共享 A100 曾忙碌后转空闲，观察器已按规则退出。
 
-实证表、研究边界和停止理由见 [RESULTS.md](RESULTS.md)、[REVIEW.md](REVIEW.md) 与 [FAILED_IDEAS.md](FAILED_IDEAS.md)。数据依赖和再立项所需证据见 [SCALE-PLAN.md](SCALE-PLAN.md)。版本控制只保存到指定本地项目，公开 GitHub 仓库未发布研究内容。
+实证表、研究边界和停止理由见 [RESULTS.md](RESULTS.md)、[REVIEW.md](REVIEW.md) 与 [FAILED_IDEAS.md](FAILED_IDEAS.md)。数据依赖和再立项所需证据见 [SCALE-PLAN.md](SCALE-PLAN.md)。用户已明确授权将研究代码、方案、结果汇总和独立审稿记录发布到公开 GitHub 仓库。发布状态以远端分支核验为准。
